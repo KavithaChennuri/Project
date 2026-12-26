@@ -10,7 +10,7 @@ namespace ConsoleApp1.KAVITHA
     {
         int a = 1;
         int b = 2;
-        
+        string name="iam kavitha";
     }
   
 }
